@@ -1,0 +1,6 @@
+.vscode/
+*.o
+*.d
+isodir/
+kernel.bin
+kfs1.iso
